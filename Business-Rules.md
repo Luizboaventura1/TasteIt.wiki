@@ -43,13 +43,13 @@ The application utilizes the following key interface structures to define data m
 
 ```typescript
 interface Recipe {
-	id: string;
+  id: string;
   userId: string;
-	imageUrl: string;
-	author: string;
-	title: string;
-	description: string;
-	createAt: Date;
+  imageUrl: string;
+  author: string;
+  title: string;
+  description: string;
+  createAt: Date;
 }
 
 export default Recipe;
