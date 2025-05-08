@@ -2,6 +2,7 @@
 
 This document provides a comprehensive overview of the TasteIt project, including its functionality, folder structure, business rules, and recommended best practices.
 
+
 ## Installation
 
 Follow these steps to set up the TasteIt project on your local machine:
@@ -57,6 +58,7 @@ Follow these steps to set up the TasteIt project on your local machine:
     NEXT_PUBLIC_FIREBASE_APP_ID=YOUR_APP_ID
     ```
 
+
 ## Project Structure
 
 This project is organized following a modular and scalable structure, making it easy to maintain and extend. Below is an overview of the main directories and their purposes:
@@ -86,3 +88,55 @@ This project is organized following a modular and scalable structure, making it 
 -   📖 `README.md`: This file provides an overview of the project, including setup instructions, usage guidelines, and other relevant information.
 -   🖋️ `tsconfig.json`: This file configures the TypeScript compiler options for your project, specifying how TypeScript code should be compiled into JavaScript.
 
+
+## Contributing to TasteIt
+
+We welcome contributions from the community to make TasteIt even better! There are several ways you can contribute, regardless of your coding experience.
+
+### Contributing Without Code
+
+Even if you're not a developer, you can still contribute significantly by:
+
+* **Reporting Issues:** If you encounter any bugs, unexpected behavior, or have suggestions for improvements, please open a new issue on our GitHub repository. Be as detailed as possible in your report, including steps to reproduce the issue, your browser and operating system information, and any relevant screenshots. Clear and well-documented issues help developers understand and address problems effectively.
+
+### Contributing Through Pull Requests (Code Contributions)
+
+If you're a developer and want to contribute code, please follow these guidelines:
+
+1.  **Open an Issue First:** Before starting to work on a feature or bug fix, please open a new issue to discuss your proposal. This allows the project maintainers and other contributors to provide feedback, ensure the contribution aligns with the project's goals, and avoid potential duplication of effort. Clearly describe the problem you're trying to solve or the feature you want to implement.
+
+2.  **Issue Approval:** Once your issue is created, the project maintainers will review it. If your proposal is approved, you can proceed with developing the solution.
+
+3.  **Fork the Repository:** Fork the TasteIt repository to your own GitHub account if you haven't already.
+
+4.  **Create a Branch:** Create a new branch in your forked repository for your contribution. Use a descriptive name for your branch (e.g., `feature/new-recipe-form`, `fix/button-styling`).
+
+    ```bash
+    git checkout -b feature/your-feature-name
+    ```
+
+5.  **Implement Your Changes:** Develop your feature or bug fix, ensuring that your code follows the project's coding style and best practices. Write clear and concise code, and add comments where necessary.
+
+6.  **Test Your Changes:** Thoroughly test your changes to ensure they work as expected and don't introduce any new issues.
+
+7.  **Commit Your Changes:** Commit your changes with clear and informative commit messages. Follow conventional commit message guidelines if possible.
+
+    ```bash
+    git commit -m "feat: Add new recipe creation form"
+    ```
+
+8.  **Push to Your Fork:** Push your branch to your forked repository on GitHub.
+
+    ```bash
+    git push origin feature/your-feature-name
+    ```
+
+9.  **Submit a Pull Request:** Go to the original TasteIt repository on GitHub and click the "New Pull Request" button. Select your forked repository and the branch you created as the source, and the main repository's `main` branch (or the designated development branch) as the destination.
+
+10. **Provide a Clear Description:** In your pull request description, clearly explain the changes you've made, the problem you're solving, or the feature you're adding. Reference the issue number if applicable (e.g., "Fixes #123: Button styling issue"). Include any relevant screenshots or context that can help reviewers understand your changes.
+
+11. **Code Review:** Your pull request will be reviewed by the project maintainers. They may provide feedback or request changes. Be prepared to address any comments and revise your code accordingly.
+
+12. **Merge:** Once your pull request is approved and all feedback has been addressed, the maintainers will merge your changes into the main repository.
+
+Thank you for your interest in contributing to TasteIt! Your help is greatly appreciated. 🤝
