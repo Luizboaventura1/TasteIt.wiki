@@ -42,6 +42,8 @@ The application utilizes the following key interface structures to define data m
 #### `Recipe` Interface
 
 ```typescript
+import RecipeCategory from "@/enums/RecipeCategory"
+
 interface Recipe {
   id: string,
   userId: string,
