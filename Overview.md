@@ -68,6 +68,9 @@ This project is organized following a modular and scalable structure, making it 
 -   🖼️ `public/`: This directory is for static assets such as images, fonts, and any other files that should be served directly by the browser without any processing by Next.js.
 -   📂 `src/`: This is the core directory containing the main source code of your application.
     -   🧩 `components/`: This directory holds reusable UI components that are used across different parts of the application. Organizing components here promotes modularity and maintainability.
+        - `features/`: This folder contains components with logic that can impact the system in some way.
+        - `layouts/`: Contains ready-to-use layouts, such as a menu.
+        - `ui/`: Here are the components without logic
     -   📌 `constants/`: This directory is intended for storing application-wide constants, such as API endpoints, fixed values, or configuration settings.
     -   🏷️ `enums/`: This directory contains TypeScript enums (enumerations), which are a way to define a set of named constants, improving code readability and type safety.
     -   📄 `interfaces/`: This directory holds TypeScript interfaces and type aliases, which define the structure of data and objects used within the application, enhancing type checking and development experience.
