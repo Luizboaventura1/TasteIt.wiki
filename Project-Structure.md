@@ -41,3 +41,6 @@ Other binary assets
 
 ## Key Files
 See here a detailed explanation of important files that ensure the application works: [Key Files](https://github.com/Luizboaventura1/TasteIt/wiki/Key-Files)
+
+## Features
+Documentation of all application features: [Features Doc](https://github.com/Luizboaventura1/TasteIt/wiki/Features)
