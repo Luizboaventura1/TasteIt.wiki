@@ -1,7 +1,7 @@
 # What's the Key Files page?
 This page provides a detailed explanation of the key files essential for the application's proper functioning.
 
-## `src/pages/AppInitializer.tsx`:
+## `src/lib/AppInitializer.tsx`:
 When the application is initialized, the `AppInitializer` file loads the user data into the reducer `src/store/User/userReducer.ts` if the user is logged in. This way it is simpler to manage the general loading of data into the store through a main file.
 
 ## `src/store/`:
