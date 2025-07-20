@@ -1,1 +1,8 @@
+* [Home](/Home)
+    * [General information](/General-information)
+* [Best practices](/Best-practices)
+* [Business Rules](/Business-Rules)
+* [Features](/Features)
+* [Overview](/Overview)
+* [Project Structure](/Project-Structure)
 * [Key Files](/Key-Files)
