@@ -13,26 +13,26 @@ src/
 └── assets/         # Static resources (images, fonts, stylesheets)
 ```
 ## Detailed Explanation
-### `pages/`:
+### `pages/`
 Contains all route-level page components. Each file typically corresponds to a specific application route.
 
-### `components/`:
+### `components/`
 This is where components with and without logic are organized. The ui folder stores components without logic and the features folder stores components with logic.
-## `constants/`:
+## `constants/`
 Stores immutable application data including:
 Error messages and validation texts
 Application configuration
 Localization strings
 Other static reference data
 
-### `services/`:
+### `services/`
 Contains high-level application services that handle:
 API communication
 Database interactions
 Authentication flows
 Other business logic operations
 
-### `assets/`:
+### `assets/`
 Manages all static resources:
 Image files (PNG, SVG, etc.)
 Font assets
