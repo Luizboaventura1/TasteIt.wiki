@@ -67,6 +67,8 @@ This project is organized following a modular and scalable structure, making it 
 -   📦 `node_modules/`: This directory houses all the npm (Node Package Manager) dependencies that your project relies on. It is automatically managed by npm based on the `package.json` file.
 -   🖼️ `public/`: This directory is for static assets such as images, fonts, and any other files that should be served directly by the browser without any processing by Next.js.
 -   📂 `src/`: This is the core directory containing the main source code of your application.
+    -   🧭 `App/`: This is the app directory, which houses all application routes and is the foundation of Next.js's native App Router.
+The App Router provides a powerful, file-system based routing solution, allowing you to define routes, layouts, loading states, and error boundaries directly within your project's file structure.
     -   🧩 `components/`: This directory holds reusable UI components that are used across different parts of the application. Organizing components here promotes modularity and maintainability.
         - `features/`: This folder contains components with logic that can impact the system in some way.
         - `layouts/`: Contains ready-to-use layouts, such as a menu.
@@ -75,7 +77,6 @@ This project is organized following a modular and scalable structure, making it 
     -   🏷️ `enums/`: This directory contains TypeScript enums (enumerations), which are a way to define a set of named constants, improving code readability and type safety.
     -   📄 `interfaces/`: This directory holds TypeScript interfaces and type aliases, which define the structure of data and objects used within the application, enhancing type checking and development experience.
     -   🛠️ `lib/`: This directory typically contains utility functions, helper modules, and integrations with third-party libraries that don't directly relate to a specific feature or service.
-    -   🧭 `pages/`: This is a special directory in Next.js that defines the different routes (pages) of your application. Each file in this directory (e.g., `index.js`, `about.js`) becomes a separate route.
     -   🚀 `services/`: This directory usually contains modules responsible for handling API calls, data fetching, and other business logic that interacts with backend services or data sources.
     -   🎨 `globals.css`: This file typically contains global CSS styles that apply to the entire application.
 -   🔑 `.env.local`: This file is used to store local environment variables that are specific to your development environment. These variables are often used for API keys or other sensitive configuration.
