@@ -6,7 +6,7 @@ This document describes the organization of the project's folder structure and i
 
 ```plaintext
 src/
-├── pages/          # Application page components (route-level)
+├── App/            # Application page components (route-level)
 ├── components/     # Reusable UI components (presentational/dumb components)
 ├── constants/      # Static data (error messages, labels, configuration values)
 ├── services/       # Business logic and infrastructure services (API, database, auth)
