@@ -5,9 +5,9 @@ This section outlines the business rules and constraints implemented within the 
 ### General Rules
 
 * **Maximum Recipes per User:** Each registered user can create a maximum of **10** recipes.
-* **Recipe Title Length:** The title of a recipe is limited to a maximum of **60 characters**.
-* **Recipe Description Length:** The description of a recipe can have up to **2000 characters**.
-* **Image Size Limit:** The maximum allowed size for any recipe image uploaded by a user is **1 MB**.
+* **Recipe Title Length:** The title of a recipe is limited to a maximum of **60 characters** and minimum of **10 characters**.
+* **Recipe Description Length:** The description of a recipe can have up to **2000 characters** and minimum of **50 characters**.
+* **Image Size Limit:** The maximum allowed size for any recipe image uploaded by a user is **1 MB**. The minimum image resolution is 680x 440px.
 
 ### Application Routes
 
