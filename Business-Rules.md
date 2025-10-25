@@ -24,7 +24,6 @@ The TasteIt application features the following routes:
 The following routes are accessible only to logged-in users:
 
 * `/favoriteRecipes`
-* `/profile`
 
 ### User Actions
 
