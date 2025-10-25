@@ -25,7 +25,6 @@ The following routes are accessible only to logged-in users:
 
 * `/favoriteRecipes`
 * `/profile`
-* `/recipe`
 
 ### User Actions
 
